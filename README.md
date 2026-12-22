@@ -1,4 +1,4 @@
-# Epoll-Based Non-Blocking Redis Clone
+# EpollKV – High-Performance In-Memory Key-Value Store
 
 #### I will update this page. It is not working like this now.
 > ⚠️ **Note:** This project evolved from a simple HTTP server into a high-performance, in-memory Key-Value store (Redis clone). It is written entirely in C from scratch, emphasizing robust system architecture, manual memory management, and high concurrency.
